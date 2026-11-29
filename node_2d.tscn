@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b56g75vwbs0o8"]
+
+[ext_resource type="Script" uid="uid://bnh4pj4d8f1tf" path="res://sprite_2d.gd" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://bg6fn6js05eym" path="res://icon.svg" id="2_epypp"]
+
+[node name="Node2D" type="Node2D" unique_id=113834703]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=122244609]
+position = Vector2(538, 341)
+script = ExtResource("1_0e48y")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=546113674]
+texture = ExtResource("2_epypp")
